@@ -6,5 +6,5 @@ const CONFIG = {
   bunny: {
     pullZoneHost: "https://COCONUDIMUDIAL.b-cdn.net",
   },
-  siteUrl: "https://facility2024.github.io/FastFotosHot",
+  siteUrl: "https://facility2024.github.io/FastFotos",
 };
