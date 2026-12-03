@@ -44,7 +44,7 @@ const App = {
             <div class="card-name">${m.name}</div>
             <div class="card-username">@${m.username || m.slug} · ${m.photos.length} post${m.photos.length!==1?"s":""}</div>
           </div>
-          <button class="btn-site" onclick="window.open('https://facility2024.github.io/FastfotosHot/?modelo=${m.slug}','_blank')">Site</button>
+          <button class="btn-site" onclick="window.open('https://facility2024.github.io/FastFotos/?modelo=${m.slug}','_blank')">Site</button>
           <button class="btn-coconudi" onclick="event.stopPropagation()">COCONUDI</button>
         </div>
         <div class="card-photos">
